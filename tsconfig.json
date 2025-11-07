@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "target": "esnext",              // Versão final da linguagem
+    "module": "nodenext",            // Commonjs, ESM, ESNext (frontend), NodeNext (backend)
+    "outDir": "./dist",
+    "lib": ["ESNext", "DOM"],        // Bibliotecas de suporte , DOM (Frontend)
+    "strict": true,                  // Modo estrito
+    "noImplicitAny": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
